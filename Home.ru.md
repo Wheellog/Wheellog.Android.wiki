@@ -1,5 +1,3 @@
-# Wheellog.Android Wiki
-
 ## electro.club
 
 В последних версиях появилась возможность загружать треки на сайт [electro.club](https://electro.club).
@@ -24,6 +22,8 @@
 
 ![edit-mac](https://user-images.githubusercontent.com/27482193/95562690-28d44600-0a25-11eb-9c23-a68c1abefe6f.jpg)
 ![change-mac](https://user-images.githubusercontent.com/27482193/95562242-92a02000-0a24-11eb-913a-8b1bfdbf97dd.jpg)
+
+_Для загрузки нужен интернет в момент остановки записи лога._
 
 ______
 
