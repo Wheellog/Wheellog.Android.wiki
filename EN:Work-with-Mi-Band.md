@@ -5,6 +5,7 @@
 <img src="https://user-images.githubusercontent.com/27482193/112874893-272e3580-90cc-11eb-80e6-7d12793046a1.png" width=300 />
 
 ### Displaying information on ⌚ Mi Band
+**Preface:** Mi Band can only read notifications from other apps. The font and text size cannot be changed. `Master for Mi Band` app can periodically send update of a notification.
 - Download [Master for Mi Band](https://play.google.com/store/apps/details?id=blacknote.mibandmaster) (или [Master for Amazfit](https://play.google.com/store/apps/details?id=blacknote.amazfitmaster))
 - Add application Wheellog 👇 
 
