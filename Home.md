@@ -1,7 +1,3 @@
-## Welcome to the Wheellog.Android wiki!
-
-### Pages in different languages:
-
 ## English
 - [Application Settings](../Application-Settings)
 - [Privacy Policy](../Privacy-Policy)
