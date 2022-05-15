@@ -2,6 +2,8 @@
 - Wheelog с включенной настройкой Mi band
 - Xiaomi Mi band 3 или новее
 
+<img src="https://user-images.githubusercontent.com/27482193/112874893-272e3580-90cc-11eb-80e6-7d12793046a1.png" width=300 />
+
 ### Настройка
 - Использовать родное приложение [Zept Life 6.0.1](https://t.me/wheellog/27826) (на версиях новее данные не идут)
 - Дальше разберетесь 😃 
