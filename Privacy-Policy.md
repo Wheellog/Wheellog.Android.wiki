@@ -1,4 +1,4 @@
-**Privacy Policy**
+## Privacy Policy
 
 The WheelLog app as an Open Source app. This SERVICE is provided by at no cost and is intended for use as is.
 
@@ -8,9 +8,13 @@ If you choose to use my Service, then you agree to the collection and use of inf
 
 The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at WheelLog unless otherwise defined in this Privacy Policy.
 
-**Information I collect**
+### Information I collect
 
-1. Device data: I may collect data about the device you’re using to run Wheellog application This data may include the device type, operating system, unique device identifiers, Bluetooth and network address, device settings and geo-location data. What I collect can depend on the individual settings of your device and software.
+1. Device data: I may collect data about the device you’re using to run Wheellog application This data may include the device type, operating system, unique device identifiers, Bluetooth and network address, device settings and geo-location data. What I collect can depend on the individual settings of your device and software. Events are collected using one or more of the following services: Google Analytics, Yandex AppMetrica.
+> **Yandex AppMetrica** is a Yandex service for analyzing applications. Data collected: Data on the use of the application, network resources; various categories of data specified in the privacy policy and the Data Processing Agreement (see links below).Place of processing: Russian Federation or other jurisdictions (see the Yandex Privacy Policy):
+> - [Privacy policy](https://yandex.ru/legal/confidential)
+> - [Compliance with the General Data Protection Regulation (GDPR)](https://appmetrica.yandex.ru/docs/data-security/gdpr.html)
+> - [Data Processing Agreement](https://yandex.ru/legal/metrica_agreement/)
 
 2. Vehicle data: I may collect data about the electric unicycle or other vehicle used with Wheellog application. This data may include the device make, model and serial number, other unique device identifiers, Bluetooth address, device settings, operating parameters and application settings.
 
@@ -22,7 +26,7 @@ Link to privacy policy of third party service providers used by the app
 
 * [electro.club](https://electro.club/wiki/696)
 
-**Legal bases for processing**
+### Legal bases for processing
 
 1. I will process your personal information lawfully, fairly and in a transparent manner. I collect and process information about you only where I have legal bases for doing so.
 
@@ -38,7 +42,7 @@ I need to process your data to comply with a legal obligation.
 
 5. I don’t keep personal information by default.
 
-**Service Providers**
+### Service Providers
 
 I may employ third-party companies and individuals due to the following reasons:
 
@@ -49,15 +53,15 @@ I may employ third-party companies and individuals due to the following reasons:
 
 I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
 
-**Security**
+### Security
 
 I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
 
-**Children’s Privacy**
+### Children’s Privacy
 
 These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do necessary actions.
 
-**Your rights and controlling your personal information**
+### Your rights and controlling your personal information
 
 1. Choice and consent: By providing personal information to me, you consent to me collecting, holding, using and disclosing your personal information in accordance with this privacy policy. If you are under 16 years of age, you must have, and warrant to the extent permitted by law to me, that you have your parent or legal guardian’s permission to access and use the website and they (your parents or guardian) have consented to you providing me with your personal information. You do not have to provide personal information to me, however, if you do not, it may affect your use of this website or the products and/or services offered on or through it.
 
@@ -74,18 +78,18 @@ Access and data portability: You may request details of the personal information
 
 7. Unsubscribe: To unsubscribe from my e-mail database or opt-out of communications (including marketing communications), please contact me using the details below or opt-out using the opt-out facilities provided in the communication.
 
-**Limits of my policy**
+### Limits of my policy
 
 This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
 This website (github.com) may link to external sites that are not operated by me. Please be aware that I have no control over the content and policies of those sites, and cannot accept responsibility or liability for their respective privacy practices.
 Link to privacy policy of [github.com](https://docs.github.com/en/github/site-policy)
 
-**Changes to This Privacy Policy**
+### Changes to This Privacy Policy
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2021-03-04
+This policy is effective as of 2022-10-16
 
-**Contact Us**
+### Contact Us
 
 If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at palachzzz.wl@gmail.com.
